@@ -111,7 +111,7 @@ Body:
 
 ```json
 {
-  "title": "New Task"
+  "text": "New Task"
 }
 ```
 
@@ -120,8 +120,7 @@ Response:
 ```json
 {
   "id": 2,
-  "title": "New Task",
-  "createdAt": "2026-05-27T10:05:00.000Z"
+  "text": "New Task",
 }
 ```
 
@@ -151,7 +150,7 @@ Response:
 
 ## Validation
 
-Task title:
+Task text:
 
 * Required
 * String
@@ -164,7 +163,7 @@ export class CreateTaskDto {
   @IsString()
   @IsNotEmpty()
   @MaxLength(255)
-  title: string;
+  text: string;
 }
 ```
 
